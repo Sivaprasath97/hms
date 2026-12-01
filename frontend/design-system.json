@@ -1,0 +1,591 @@
+{
+  "source": "harness",
+  "tokens": {
+    "colors": [
+      {
+        "name": "Background",
+        "role": "background",
+        "tones": [
+          "#F7F9FE",
+          "#101417"
+        ],
+        "foreground": "#E0E2E8",
+        "value": "#101417",
+        "id": "background"
+      },
+      {
+        "id": "error",
+        "tones": [
+          "#BA1A1A",
+          "#FFB4AB"
+        ],
+        "value": "#FFB4AB",
+        "name": "Error",
+        "foreground": "#690005",
+        "role": "error"
+      },
+      {
+        "id": "error-container",
+        "tones": [
+          "#FFDAD6",
+          "#93000A"
+        ],
+        "foreground": "#FFDAD6",
+        "value": "#93000A",
+        "role": "error-container",
+        "name": "Error Container"
+      },
+      {
+        "name": "Inverse Primary",
+        "tones": [
+          "#94CCFF",
+          "#006399"
+        ],
+        "role": "inverse-primary",
+        "value": "#006399",
+        "id": "inverse-primary"
+      },
+      {
+        "name": "Inverse Surface",
+        "role": "inverse-surface",
+        "foreground": "#2D3135",
+        "tones": [
+          "#2D3135",
+          "#E0E2E8"
+        ],
+        "id": "inverse-surface",
+        "value": "#E0E2E8"
+      },
+      {
+        "id": "outline",
+        "tones": [
+          "#707881",
+          "#8A919A"
+        ],
+        "value": "#8A919A",
+        "role": "outline",
+        "name": "Outline"
+      },
+      {
+        "name": "Outline Variant",
+        "role": "outline-variant",
+        "id": "outline-variant",
+        "tones": [
+          "#C0C7D1",
+          "#40474F"
+        ],
+        "value": "#40474F"
+      },
+      {
+        "role": "primary",
+        "tones": [
+          "#00507D",
+          "#94CCFF"
+        ],
+        "foreground": "#003352",
+        "name": "Primary",
+        "id": "primary",
+        "value": "#94CCFF"
+      },
+      {
+        "role": "primary-container",
+        "foreground": "#CBE4FF",
+        "name": "Primary Container",
+        "id": "primary-container",
+        "value": "#0369A1"
+      },
+      {
+        "value": "#000000",
+        "name": "Scrim",
+        "role": "scrim",
+        "id": "scrim"
+      },
+      {
+        "tones": [
+          "#006A61",
+          "#6BD8CB"
+        ],
+        "value": "#6BD8CB",
+        "foreground": "#003732",
+        "name": "Secondary",
+        "role": "secondary",
+        "id": "secondary"
+      },
+      {
+        "foreground": "#001D1A",
+        "id": "secondary-container",
+        "role": "secondary-container",
+        "name": "Secondary Container",
+        "tones": [
+          "#B3FFF3",
+          "#29A195"
+        ],
+        "value": "#29A195"
+      },
+      {
+        "role": "shadow",
+        "value": "#000000",
+        "name": "Shadow",
+        "id": "shadow"
+      },
+      {
+        "role": "surface",
+        "name": "Surface",
+        "tones": [
+          "#F7F9FE",
+          "#101417"
+        ],
+        "value": "#101417",
+        "id": "surface",
+        "foreground": "#E0E2E8"
+      },
+      {
+        "id": "surface-bright",
+        "tones": [
+          "#FFFFFF",
+          "#36393E"
+        ],
+        "value": "#36393E",
+        "role": "surface-bright",
+        "name": "Surface Bright"
+      },
+      {
+        "tones": [
+          "#ECEEF3",
+          "#1D2024"
+        ],
+        "value": "#1D2024",
+        "id": "surface-container",
+        "name": "Surface Container",
+        "role": "surface-container"
+      },
+      {
+        "id": "surface-container-high",
+        "tones": [
+          "#E6E8ED",
+          "#272A2E"
+        ],
+        "role": "surface-container-high",
+        "value": "#272A2E",
+        "name": "Surface Container High"
+      },
+      {
+        "name": "Surface Container Highest",
+        "role": "surface-container-highest",
+        "id": "surface-container-highest",
+        "tones": [
+          "#E0E2E8",
+          "#323539"
+        ],
+        "value": "#323539"
+      },
+      {
+        "role": "surface-container-low",
+        "id": "surface-container-low",
+        "name": "Surface Container Low",
+        "tones": [
+          "#F2F3F9",
+          "#191C20"
+        ],
+        "value": "#191C20"
+      },
+      {
+        "id": "surface-container-lowest",
+        "tones": [
+          "#FFFFFF",
+          "#0B0F12"
+        ],
+        "value": "#0B0F12",
+        "role": "surface-container-lowest",
+        "name": "Surface Container Lowest"
+      },
+      {
+        "tones": [
+          "#D8DADF",
+          "#101417"
+        ],
+        "value": "#101417",
+        "id": "surface-dim",
+        "name": "Surface Dim",
+        "role": "surface-dim"
+      },
+      {
+        "id": "surface-variant",
+        "tones": [
+          "#DCE3ED",
+          "#40474F"
+        ],
+        "value": "#40474F",
+        "role": "surface-variant",
+        "name": "Surface Variant",
+        "foreground": "#C0C7D1"
+      },
+      {
+        "tones": [
+          "#733F00",
+          "#FFB878"
+        ],
+        "id": "tertiary",
+        "value": "#FFB878",
+        "foreground": "#4C2700",
+        "name": "Tertiary",
+        "role": "tertiary"
+      },
+      {
+        "value": "#955301",
+        "foreground": "#FFDBBE",
+        "name": "Tertiary Container",
+        "role": "tertiary-container",
+        "id": "tertiary-container"
+      },
+      {
+        "name": "Info",
+        "value": "#0369A1",
+        "role": "info",
+        "foreground": "#FFFFFF",
+        "id": "info"
+      },
+      {
+        "role": "info-container",
+        "id": "info-container",
+        "name": "Info Container",
+        "value": "#CDE5FF",
+        "foreground": "#003352"
+      },
+      {
+        "foreground": "#FFFFFF",
+        "name": "Success",
+        "role": "success",
+        "value": "#146C2E",
+        "id": "success"
+      },
+      {
+        "name": "Success Container",
+        "value": "#D3F2D8",
+        "role": "success-container",
+        "foreground": "#0B461B",
+        "id": "success-container"
+      },
+      {
+        "id": "warning",
+        "foreground": "#FFFFFF",
+        "value": "#8E4F00",
+        "role": "warning",
+        "name": "Warning"
+      },
+      {
+        "value": "#FFDBBE",
+        "id": "warning-container",
+        "foreground": "#4C2700",
+        "role": "warning-container",
+        "name": "Warning Container"
+      }
+    ],
+    "spacing": [
+      {
+        "name": "gutter-lg",
+        "id": "gutter-lg",
+        "value": "24px"
+      },
+      {
+        "value": "16px",
+        "id": "gutter-md",
+        "name": "gutter-md"
+      },
+      {
+        "id": "gutter-sm",
+        "name": "gutter-sm",
+        "value": "8px"
+      },
+      {
+        "name": "gutter-xl",
+        "value": "32px",
+        "id": "gutter-xl"
+      },
+      {
+        "value": "4px",
+        "name": "gutter-xs",
+        "id": "gutter-xs"
+      },
+      {
+        "id": "page-margin",
+        "name": "page-margin",
+        "value": "24px"
+      },
+      {
+        "name": "section",
+        "value": "32px",
+        "id": "section"
+      }
+    ],
+    "type": [
+      {
+        "letterSpacing": "0px",
+        "id": "body-lg",
+        "lineHeight": "22px",
+        "family": "Commissioner",
+        "weight": 400,
+        "size": "15px",
+        "name": "Body LG"
+      },
+      {
+        "name": "Body MD",
+        "weight": 400,
+        "size": "14px",
+        "letterSpacing": "0px",
+        "lineHeight": "20px",
+        "id": "body-md",
+        "family": "Commissioner"
+      },
+      {
+        "weight": 400,
+        "letterSpacing": "0.1px",
+        "id": "body-sm",
+        "family": "Commissioner",
+        "size": "12px",
+        "lineHeight": "18px",
+        "name": "Body SM"
+      },
+      {
+        "lineHeight": "44px",
+        "letterSpacing": "-0.5px",
+        "family": "Red Hat Display",
+        "weight": 700,
+        "id": "display-lg",
+        "name": "Display LG",
+        "size": "36px"
+      },
+      {
+        "letterSpacing": "-0.25px",
+        "name": "Headline LG",
+        "weight": 700,
+        "size": "28px",
+        "lineHeight": "34px",
+        "family": "Red Hat Display",
+        "id": "headline-lg"
+      },
+      {
+        "family": "Red Hat Display",
+        "letterSpacing": "-0.15px",
+        "name": "Headline MD",
+        "lineHeight": "28px",
+        "size": "22px",
+        "id": "headline-md",
+        "weight": 600
+      },
+      {
+        "lineHeight": "24px",
+        "family": "Red Hat Display",
+        "name": "Headline SM",
+        "letterSpacing": "0px",
+        "size": "18px",
+        "id": "headline-sm",
+        "weight": 600
+      },
+      {
+        "weight": 600,
+        "letterSpacing": "0.1px",
+        "lineHeight": "20px",
+        "id": "label-lg",
+        "size": "14px",
+        "name": "Label LG",
+        "family": "Commissioner"
+      },
+      {
+        "weight": 600,
+        "id": "label-md",
+        "letterSpacing": "0.2px",
+        "lineHeight": "16px",
+        "family": "Commissioner",
+        "size": "12px",
+        "name": "Label MD"
+      },
+      {
+        "size": "12px",
+        "id": "label-sm",
+        "name": "Label SM",
+        "weight": 500,
+        "lineHeight": "16px",
+        "family": "Commissioner",
+        "letterSpacing": "0.25px"
+      },
+      {
+        "weight": 500,
+        "letterSpacing": "0px",
+        "family": "Source Code Pro",
+        "id": "mono-md",
+        "lineHeight": "18px",
+        "name": "Mono MD",
+        "size": "13px"
+      },
+      {
+        "letterSpacing": "0px",
+        "name": "Title MD",
+        "family": "Commissioner",
+        "size": "16px",
+        "weight": 600,
+        "id": "title-md",
+        "lineHeight": "22px"
+      }
+    ],
+    "radius": [
+      {
+        "id": "DEFAULT",
+        "name": "DEFAULT",
+        "value": "8px"
+      },
+      {
+        "value": "9999px",
+        "id": "full",
+        "name": "full"
+      },
+      {
+        "name": "lg",
+        "value": "16px",
+        "id": "lg"
+      },
+      {
+        "name": "md",
+        "value": "12px",
+        "id": "md"
+      },
+      {
+        "id": "sm",
+        "name": "sm",
+        "value": "4px"
+      },
+      {
+        "name": "xl",
+        "value": "20px",
+        "id": "xl"
+      }
+    ],
+    "surface": {
+      "dark": {
+        "onSurface": "#C0C7D1",
+        "background": "#101417",
+        "outline": "#40474F",
+        "surface": "#1D2024",
+        "foreground": "#E0E2E8"
+      },
+      "light": {
+        "surface": "#ECEEF3",
+        "outline": "#C0C7D1",
+        "foreground": "#191C20",
+        "onSurface": "#40474F",
+        "background": "#F7F9FE"
+      }
+    }
+  },
+  "identity": {
+    "voice": "- **Tone of Voice:** Clear, clinical, and direct. Labels prioritize accuracy over flair (e.g., \"Admit Patient\", \"Dispense Prescription\", \"Pending TPA Approval\").\n- **Capitalisation:** Title Case for navigation items, page titles, and primary action buttons; Sentence case for helper text, empty states, and descriptions.\n- **Numbers & Dates:** Use `tabular-nums` for all metrics, currency (`$124,850`), bed occupancy (`84.2%`), and dates (`Dec 01, 2026`). Patient identifiers follow `MRN-2026-XXXX`.\n- **Action Labels:** Always use verb-object labels (`Book Appointment`, `Export Report`, `Register Patient`).",
+    "name": "MedCore HMS",
+    "description": "MedCore HMS is built for high-stakes clinical and administrative environments where speed, legibility, and zero ambiguity matter. The interface evokes calm clinical precision: generous white and cool-tinted neutral surfaces keep dense patient, bed, lab, and billing data effortless to scan during long shifts.\n\nThe visual language blends **Corporate / Modern** structure with **Minimalism**\u2014relying on subtle tonal surface steps, crisp 1px structural hairlines, and purposeful color-coded status indicators rather than heavy shadows or decorative flourishes.\n\n- **Audience:** Hospital Admins, Super Admins, Doctors, Nurses, Receptionists, Pharmacists, Lab Technicians, Accountants, and Patients.\n- **Emotional Response:** Trustworthy, composed, organized, and responsive.",
+    "statement": "A calm, high-clarity clinical design system for an enterprise multi-specialty Hospital Management System with soft blue and teal accents on crisp white surfaces."
+  },
+  "components": [
+    {
+      "filePath": "components/badge.html",
+      "name": "Badge",
+      "category": "Feedback",
+      "id": "badge",
+      "variants": [
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: badge-numeric -->\n      <span\n        data-component-id=\"badge-numeric\"\n        data-component-type=\"badge\"\n        data-component-variant=\"numeric\"\n        role=\"status\"\n        class=\"inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary tabular-nums\"\n      >\n        <span class=\"font-label text-label-sm\" data-design-text-token=\"label-sm\">12</span>\n      </span>\n    </div>",
+          "name": "Numeric"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: badge-dot -->\n      <span\n        data-component-id=\"badge-dot\"\n        data-component-type=\"badge\"\n        data-component-variant=\"dot\"\n        role=\"status\"\n        aria-label=\"New activity\"\n        class=\"inline-block w-2.5 h-2.5 rounded-full bg-light-error\"\n      >\n      </span>\n    </div>",
+          "name": "Dot"
+        },
+        {
+          "name": "Status Variants",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: badge-success -->\n      <span\n        data-component-id=\"badge-success\"\n        data-component-type=\"badge\"\n        data-component-variant=\"success\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container\"\n      >\n        <span class=\"font-label text-label-sm\" data-design-text-token=\"label-sm\">Completed</span>\n      </span>\n\n      <!-- COMPONENT: badge-warning -->\n      <span\n        data-component-id=\"badge-warning\"\n        data-component-type=\"badge\"\n        data-component-variant=\"warning\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container\"\n      >\n        <span class=\"font-label text-label-sm\" data-design-text-token=\"label-sm\">Pending</span>\n      </span>\n\n      <!-- COMPONENT: badge-error -->\n      <span\n        data-component-id=\"badge-error\"\n        data-component-type=\"badge\"\n        data-component-variant=\"error\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container\"\n      >\n        <span class=\"font-label text-label-sm\" data-design-text-token=\"label-sm\">Critical</span>\n      </span>\n\n      <!-- COMPONENT: badge-status -->\n      <span\n        data-component-id=\"badge-status\"\n        data-component-type=\"badge\"\n        data-component-variant=\"status\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-info-container text-on-info-container\"\n      >\n        <span class=\"font-label text-label-sm\" data-design-text-token=\"label-sm\">Admitted</span>\n      </span>\n    </div>"
+        }
+      ]
+    },
+    {
+      "id": "button",
+      "variants": [
+        {
+          "name": "Primary &amp; Secondary",
+          "html": "<div class=\"flex flex-wrap items-end gap-gutter-md\">\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"font-label text-label-sm text-light-outline\">Primary</span>\n        <!-- COMPONENT: button-primary -->\n        <button\n          data-component-id=\"button-primary\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change disabled:opacity-50 disabled:pointer-events-none\"\n        >\n          <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">Register Patient</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"font-label text-label-sm text-light-outline\">Secondary</span>\n        <!-- COMPONENT: button-secondary -->\n        <button\n          data-component-id=\"button-secondary\"\n          data-component-type=\"button\"\n          data-component-variant=\"secondary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change disabled:opacity-50 disabled:pointer-events-none\"\n        >\n          <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">Export Report</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-gutter-xs\">\n        <span class=\"font-label text-label-sm text-light-outline\">Disabled</span>\n        <!-- COMPONENT: button-primary-disabled -->\n        <button\n          data-component-id=\"button-primary-disabled\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          disabled\n          class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary opacity-50 pointer-events-none\"\n        >\n          <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">Discharge Pending</span>\n        </button>\n      </div>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: button-icon -->\n      <button\n        data-component-id=\"button-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"icon\"\n        type=\"button\"\n        aria-label=\"Notifications\"\n        class=\"inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low hover:text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change\"\n      >\n        <span class=\"material-symbols-outlined text-[20px]\">notifications</span>\n      </button>\n    </div>",
+          "name": "Icon"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-md\">\n      <!-- COMPONENT: button-with-icon -->\n      <button\n        data-component-id=\"button-with-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"with-icon\"\n        type=\"button\"\n        class=\"inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change\"\n      >\n        <span class=\"material-symbols-outlined text-[18px]\" aria-hidden=\"true\">person_add</span>\n        <span class=\"font-label text-label-lg\" data-design-text-token=\"label-lg\">New Admission</span>\n      </button>\n    </div>",
+          "name": "With Icon"
+        }
+      ],
+      "category": "Actions",
+      "name": "Button",
+      "filePath": "components/button.html"
+    },
+    {
+      "variants": [
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-md\">\n      <!-- COMPONENT: card-elevated -->\n      <article\n        data-component-id=\"card-elevated\"\n        data-component-type=\"card\"\n        data-component-variant=\"elevated\"\n        class=\"bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md\"\n      >\n        <header class=\"flex items-center justify-between gap-gutter-sm\">\n          <div class=\"flex flex-col gap-gutter-xs\">\n            <h3 class=\"font-title text-title-md text-light-on-surface-variant\" data-design-text-token=\"title-md\">Bed Occupancy Rate</h3>\n            <p class=\"font-body text-body-sm text-light-outline\" data-design-text-token=\"body-sm\">Across 420 licensed beds</p>\n          </div>\n          <div class=\"w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0\">\n            <span class=\"material-symbols-outlined text-[20px]\">bed</span>\n          </div>\n        </header>\n        <div class=\"flex items-baseline justify-between gap-gutter-sm\">\n          <span class=\"font-display text-headline-lg text-light-on-surface tabular-nums\" data-design-text-token=\"headline-lg\">84.2%</span>\n          <span class=\"font-label text-label-sm text-success bg-success-container px-2.5 py-0.5 rounded-full tabular-nums\" data-design-text-token=\"label-sm\">+2.4% vs last wk</span>\n        </div>\n      </article>\n    </div>",
+          "name": "Elevated (metric &amp; Content Card)"
+        },
+        {
+          "name": "Action",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-md\">\n      <!-- COMPONENT: card-action -->\n      <article\n        data-component-id=\"card-action\"\n        data-component-type=\"card\"\n        data-component-variant=\"action\"\n        class=\"bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md\"\n      >\n        <header class=\"flex flex-col gap-gutter-xs\">\n          <h3 class=\"font-title text-title-md text-light-on-surface\" data-design-text-token=\"title-md\">Pending TPA Claims</h3>\n          <p class=\"font-body text-body-sm text-light-on-surface-variant\" data-design-text-token=\"body-sm\">14 insurance pre-authorizations awaiting verification</p>\n        </header>\n        <div>\n          <p class=\"font-body text-body-md text-light-on-surface tabular-nums\" data-design-text-token=\"body-md\">Total pending value: $48,920.00</p>\n        </div>\n        <footer class=\"pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end gap-gutter-sm\">\n          <button type=\"button\" class=\"px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change\">\n            <span data-design-text-token=\"label-md\">Review Claims</span>\n          </button>\n        </footer>\n      </article>\n    </div>"
+        },
+        {
+          "name": "Interactive",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-gutter-md\">\n      <!-- COMPONENT: card-interactive -->\n      <a\n        href=\"#module\"\n        data-component-id=\"card-interactive\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change\"\n      >\n        <header class=\"flex items-center justify-between gap-gutter-sm\">\n          <h3 class=\"font-title text-title-md text-light-on-surface\" data-design-text-token=\"title-md\">OPD Queue</h3>\n          <span class=\"material-symbols-outlined text-light-primary text-[20px]\">arrow_forward</span>\n        </header>\n        <div>\n          <p class=\"font-body text-body-md text-light-on-surface-variant\" data-design-text-token=\"body-md\">View 38 active outpatient consultations across 6 clinics.</p>\n        </div>\n      </a>\n\n      <!-- COMPONENT: card-interactive-2 -->\n      <div\n        role=\"button\"\n        tabindex=\"0\"\n        data-component-id=\"card-interactive-2\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change cursor-pointer\"\n      >\n        <header class=\"flex items-center justify-between gap-gutter-sm\">\n          <h3 class=\"font-title text-title-md text-light-on-surface\" data-design-text-token=\"title-md\">Lab Reports Ready</h3>\n          <span class=\"material-symbols-outlined text-light-secondary text-[20px]\">biotech</span>\n        </header>\n        <div>\n          <p class=\"font-body text-body-md text-light-on-surface-variant\" data-design-text-token=\"body-md\">19 hematology and radiology reports awaiting sign-off.</p>\n        </div>\n      </div>\n    </div>"
+        }
+      ],
+      "name": "Card",
+      "category": "Containment",
+      "id": "card",
+      "filePath": "components/card.html"
+    },
+    {
+      "name": "Table",
+      "id": "table",
+      "variants": [
+        {
+          "html": "<div class=\"w-full overflow-x-auto\">\n      <!-- COMPONENT: table-standard -->\n      <div\n        data-component-id=\"table-standard\"\n        data-component-type=\"table\"\n        data-component-variant=\"standard\"\n        class=\"w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden\"\n      >\n        <table class=\"w-full text-left border-collapse\">\n          <thead class=\"bg-light-surface-container-low border-b border-light-outline-variant\">\n            <tr>\n              <th scope=\"col\" class=\"px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant\">\n                <span data-design-text-token=\"label-md\">Patient ID</span>\n              </th>\n              <th scope=\"col\" class=\"px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant\">\n                <span data-design-text-token=\"label-md\">Patient Name</span>\n              </th>\n              <th scope=\"col\" class=\"px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant\">\n                <span data-design-text-token=\"label-md\">Department</span>\n              </th>\n            </tr>\n          </thead>\n          <tbody class=\"divide-y divide-light-outline-variant\">\n            <tr class=\"hover:bg-light-surface-container-low transition-colors duration-state-change\">\n              <td class=\"px-gutter-md py-3\">\n                <span class=\"font-mono text-mono-md text-light-primary tabular-nums\" data-design-text-token=\"mono-md\">MRN-2026-8419</span>\n              </td>\n              <td class=\"px-gutter-md py-3\">\n                <span class=\"font-body text-body-md text-light-on-surface\" data-design-text-token=\"body-md\">Clara Henderson</span>\n              </td>\n              <td class=\"px-gutter-md py-3\">\n                <span class=\"font-body text-body-md text-light-on-surface-variant\" data-design-text-token=\"body-md\">Cardiology</span>\n              </td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n    </div>",
+          "name": "Standard"
+        },
+        {
+          "name": "Interactive",
+          "html": "<div class=\"w-full\">\n      <!-- COMPONENT: table-interactive -->\n      <div\n        data-component-id=\"table-interactive\"\n        data-component-type=\"table\"\n        data-component-variant=\"interactive\"\n        class=\"w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden\"\n      >\n        <div class=\"p-gutter-md border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm\">\n          <div class=\"relative w-full sm:w-72\">\n            <span class=\"material-symbols-outlined text-[18px] text-light-outline absolute left-3 top-1/2 -translate-y-1/2\">search</span>\n            <input type=\"search\" placeholder=\"Search patient or MRN...\" class=\"w-full pl-9 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:outline-none focus:ring-2 focus:ring-light-primary\" />\n          </div>\n        </div>\n        <div class=\"overflow-x-auto\">\n          <table class=\"w-full text-left border-collapse\">\n            <thead class=\"bg-light-surface-container-low border-b border-light-outline-variant\">\n              <tr>\n                <th scope=\"col\" aria-sort=\"none\" class=\"px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant\">\n                  <span data-design-text-token=\"label-md\">Patient</span>\n                </th>\n                <th scope=\"col\" aria-sort=\"ascending\" class=\"px-gutter-md py-3 font-label text-label-md text-light-on-surface\">\n                  <span data-design-text-token=\"label-md\">Time</span>\n                </th>\n              </tr>\n            </thead>\n            <tbody class=\"divide-y divide-light-outline-variant\">\n              <tr class=\"hover:bg-light-surface-container-low transition-colors duration-state-change\">\n                <td class=\"px-gutter-md py-3\">\n                  <span class=\"font-body text-body-md text-light-on-surface\" data-design-text-token=\"body-md\">Marcus Vance</span>\n                </td>\n                <td class=\"px-gutter-md py-3\">\n                  <span class=\"font-body text-body-md text-light-on-surface-variant tabular-nums\" data-design-text-token=\"body-md\">09:30 AM</span>\n                </td>\n              </tr>\n            </tbody>\n          </table>\n        </div>\n        <div class=\"px-gutter-md py-3 border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between\">\n          <span class=\"font-body text-body-sm text-light-on-surface-variant tabular-nums\" data-design-text-token=\"body-sm\">Showing 1-1 of 1</span>\n        </div>\n      </div>\n    </div>"
+        },
+        {
+          "html": "<div class=\"w-full\">\n      <!-- COMPONENT: table-selectable -->\n      <div\n        data-component-id=\"table-selectable\"\n        data-component-type=\"table\"\n        data-component-variant=\"selectable\"\n        class=\"w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden\"\n      >\n        <div class=\"overflow-x-auto\">\n          <table class=\"w-full text-left border-collapse\">\n            <thead class=\"bg-light-surface-container-low border-b border-light-outline-variant\">\n              <tr>\n                <th scope=\"col\" class=\"w-10 px-gutter-md py-3\">\n                  <input type=\"checkbox\" aria-label=\"Select all rows\" class=\"rounded border-light-outline text-light-primary focus:ring-light-primary\" />\n                </th>\n                <th scope=\"col\" aria-sort=\"none\" class=\"px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant\">\n                  <span data-design-text-token=\"label-md\">Invoice ID</span>\n                </th>\n              </tr>\n            </thead>\n            <tbody class=\"divide-y divide-light-outline-variant\">\n              <tr aria-selected=\"true\" class=\"bg-light-surface-container-low\">\n                <td class=\"w-10 px-gutter-md py-3\">\n                  <input type=\"checkbox\" checked aria-label=\"Select row\" class=\"rounded border-light-outline text-light-primary focus:ring-light-primary\" />\n                </td>\n                <td class=\"px-gutter-md py-3\">\n                  <span class=\"font-mono text-mono-md text-light-primary tabular-nums\" data-design-text-token=\"mono-md\">INV-2026-4092</span>\n                </td>\n              </tr>\n            </tbody>\n          </table>\n        </div>\n      </div>\n    </div>",
+          "name": "Selectable"
+        }
+      ],
+      "category": "Navigation",
+      "filePath": "components/table.html"
+    },
+    {
+      "id": "typography",
+      "category": "Components",
+      "filePath": "components/typography.html",
+      "name": "Typography",
+      "variants": [
+        {
+          "name": "Display &amp; Headline",
+          "html": "<div class=\"flex flex-col gap-gutter-md\">\n      <!-- COMPONENT: typography-display -->\n      <h1\n        data-component-id=\"typography-display\"\n        data-component-type=\"typography\"\n        data-component-variant=\"display\"\n        data-design-text-token=\"display-lg\"\n        class=\"font-display text-display-lg text-light-on-surface tabular-nums\"\n      >1,482 Active Patients</h1>\n      <!-- COMPONENT: typography-headline -->\n      <h2\n        data-component-id=\"typography-headline\"\n        data-component-type=\"typography\"\n        data-component-variant=\"headline\"\n        data-design-text-token=\"headline-md\"\n        class=\"font-headline text-headline-md text-light-on-surface\"\n      >Department Bed Occupancy</h2>\n    </div>"
+        },
+        {
+          "name": "Body",
+          "html": "<div class=\"flex flex-col gap-gutter-sm max-w-prose\">\n      <!-- COMPONENT: typography-body -->\n      <p\n        data-component-id=\"typography-body\"\n        data-component-type=\"typography\"\n        data-component-variant=\"body\"\n        data-design-text-token=\"body-md\"\n        class=\"font-body text-body-md text-light-on-surface text-pretty\"\n      >Patient admitted to Cardiology ICU Bed C-04 under Dr. Elena Vance for post-operative monitoring.</p>\n    </div>"
+        },
+        {
+          "name": "Label &amp; Mono",
+          "html": "<div class=\"flex flex-wrap items-center gap-gutter-lg\">\n      <!-- COMPONENT: typography-label -->\n      <span\n        data-component-id=\"typography-label\"\n        data-component-type=\"typography\"\n        data-component-variant=\"label\"\n        data-design-text-token=\"label-md\"\n        class=\"font-label text-label-md text-light-on-surface-variant\"\n      >Attending Physician</span>\n      <!-- COMPONENT: typography-mono -->\n      <span\n        data-component-id=\"typography-mono\"\n        data-component-type=\"typography\"\n        data-component-variant=\"mono\"\n        data-design-text-token=\"mono-md\"\n        class=\"font-mono text-mono-md text-light-primary tabular-nums\"\n      >MRN-2026-8419</span>\n    </div>"
+        }
+      ]
+    }
+  ],
+  "designMd": "---\nname: \"MedCore HMS\"\ndescription: \"A calm, high-clarity clinical design system for an enterprise multi-specialty Hospital Management System with soft blue and teal accents on crisp white surfaces.\"\n---\n\n## Overview\n\nMedCore HMS is built for high-stakes clinical and administrative environments where speed, legibility, and zero ambiguity matter. The interface evokes calm clinical precision: generous white and cool-tinted neutral surfaces keep dense patient, bed, lab, and billing data effortless to scan during long shifts.\n\nThe visual language blends **Corporate / Modern** structure with **Minimalism**\u2014relying on subtle tonal surface steps, crisp 1px structural hairlines, and purposeful color-coded status indicators rather than heavy shadows or decorative flourishes.\n\n- **Audience:** Hospital Admins, Super Admins, Doctors, Nurses, Receptionists, Pharmacists, Lab Technicians, Accountants, and Patients.\n- **Emotional Response:** Trustworthy, composed, organized, and responsive.\n\n## Colors\n\nThe palette pairs an authoritative clinical blue (**Primary**) with a restorative medical teal (**Secondary**) over cool-tinted white surfaces. Status colors (`success`, `warning`, `error`, `info`) are strictly reserved for clinical, operational, and financial states\u2014never used decoratively.\n\n- **Primary (`#00507D`):** Used for primary CTAs, active navigation indicators, and key clinical focus states.\n- **Secondary (`#006A61`):** Used for teal clinical accents, bed availability indicators, and secondary highlights.\n- **Surfaces (`#FFFFFF` / `#F7F9FE`):** Clean white cards (`surface-container-lowest`) sit on a soft cool-white canvas (`surface`) for effortless visual separation without heavy borders.\n\n```yaml\ncolors:\n  success: \"#146C2E\"\n  on-success: \"#FFFFFF\"\n  success-container: \"#D3F2D8\"\n  on-success-container: \"#0B461B\"\n  warning: \"#8E4F00\"\n  on-warning: \"#FFFFFF\"\n  warning-container: \"#FFDBBE\"\n  on-warning-container: \"#4C2700\"\n  info: \"#0369A1\"\n  on-info: \"#FFFFFF\"\n  info-container: \"#CDE5FF\"\n  on-info-container: \"#003352\"\n  light:\n    primary: \"#00507D\"\n    on-primary: \"#FFFFFF\"\n    primary-container: \"#0369A1\"\n    on-primary-container: \"#FFFFFF\"\n    secondary: \"#006A61\"\n    on-secondary: \"#FFFFFF\"\n    secondary-container: \"#B3FFF3\"\n    on-secondary-container: \"#003732\"\n    tertiary: \"#733F00\"\n    on-tertiary: \"#FFFFFF\"\n    tertiary-container: \"#955301\"\n    on-tertiary-container: \"#FFFFFF\"\n    error: \"#BA1A1A\"\n    on-error: \"#FFFFFF\"\n    error-container: \"#FFDAD6\"\n    on-error-container: \"#690005\"\n    background: \"#F7F9FE\"\n    on-background: \"#191C20\"\n    surface: \"#F7F9FE\"\n    surface-dim: \"#D8DADF\"\n    surface-bright: \"#FFFFFF\"\n    surface-container-lowest: \"#FFFFFF\"\n    surface-container-low: \"#F2F3F9\"\n    surface-container: \"#ECEEF3\"\n    surface-container-high: \"#E6E8ED\"\n    surface-container-highest: \"#E0E2E8\"\n    on-surface: \"#191C20\"\n    surface-variant: \"#DCE3ED\"\n    on-surface-variant: \"#40474F\"\n    outline: \"#707881\"\n    outline-variant: \"#C0C7D1\"\n    inverse-surface: \"#2D3135\"\n    inverse-on-surface: \"#EFF1F6\"\n    inverse-primary: \"#94CCFF\"\n    shadow: \"#000000\"\n    scrim: \"#000000\"\n  dark:\n    primary: \"#94CCFF\"\n    on-primary: \"#003352\"\n    primary-container: \"#0369A1\"\n    on-primary-container: \"#CBE4FF\"\n    secondary: \"#6BD8CB\"\n    on-secondary: \"#003732\"\n    secondary-container: \"#29A195\"\n    on-secondary-container: \"#001D1A\"\n    tertiary: \"#FFB878\"\n    on-tertiary: \"#4C2700\"\n    tertiary-container: \"#955301\"\n    on-tertiary-container: \"#FFDBBE\"\n    error: \"#FFB4AB\"\n    on-error: \"#690005\"\n    error-container: \"#93000A\"\n    on-error-container: \"#FFDAD6\"\n    background: \"#101417\"\n    on-background: \"#E0E2E8\"\n    surface: \"#101417\"\n    surface-dim: \"#101417\"\n    surface-bright: \"#36393E\"\n    surface-container-lowest: \"#0B0F12\"\n    surface-container-low: \"#191C20\"\n    surface-container: \"#1D2024\"\n    surface-container-high: \"#272A2E\"\n    surface-container-highest: \"#323539\"\n    on-surface: \"#E0E2E8\"\n    surface-variant: \"#40474F\"\n    on-surface-variant: \"#C0C7D1\"\n    outline: \"#8A919A\"\n    outline-variant: \"#40474F\"\n    inverse-surface: \"#E0E2E8\"\n    inverse-on-surface: \"#2D3135\"\n    inverse-primary: \"#006399\"\n    shadow: \"#000000\"\n    scrim: \"#000000\"\n```\n\n## Typography\n\nMedCore HMS uses a three-role typographic hierarchy engineered for clinical scannability: **Red Hat Display** for geometric, authoritative headings and KPI figures; **Commissioner** for crisp, humanist UI labels and medical records; and **Source Code Pro** for patient IDs, MRNs, ICD codes, and financial timestamps. All numeric tables, KPIs, and timestamps use `tabular-nums`.\n\n```yaml\ntypography:\n  display-lg:\n    fontFamily: \"Red Hat Display\"\n    fontSize: 36px\n    fontWeight: 700\n    lineHeight: 44px\n    letterSpacing: -0.5px\n  display-lg-mobile:\n    fontFamily: \"Red Hat Display\"\n    fontSize: 28px\n    fontWeight: 700\n    lineHeight: 36px\n    letterSpacing: -0.25px\n  headline-lg:\n    fontFamily: \"Red Hat Display\"\n    fontSize: 28px\n    fontWeight: 700\n    lineHeight: 34px\n    letterSpacing: -0.25px\n  headline-md:\n    fontFamily: \"Red Hat Display\"\n    fontSize: 22px\n    fontWeight: 600\n    lineHeight: 28px\n    letterSpacing: -0.15px\n  headline-sm:\n    fontFamily: \"Red Hat Display\"\n    fontSize: 18px\n    fontWeight: 600\n    lineHeight: 24px\n    letterSpacing: 0px\n  title-md:\n    fontFamily: \"Commissioner\"\n    fontSize: 16px\n    fontWeight: 600\n    lineHeight: 22px\n    letterSpacing: 0px\n  body-lg:\n    fontFamily: \"Commissioner\"\n    fontSize: 15px\n    fontWeight: 400\n    lineHeight: 22px\n    letterSpacing: 0px\n  body-md:\n    fontFamily: \"Commissioner\"\n    fontSize: 14px\n    fontWeight: 400\n    lineHeight: 20px\n    letterSpacing: 0px\n  body-sm:\n    fontFamily: \"Commissioner\"\n    fontSize: 12px\n    fontWeight: 400\n    lineHeight: 18px\n    letterSpacing: 0.1px\n  label-lg:\n    fontFamily: \"Commissioner\"\n    fontSize: 14px\n    fontWeight: 600\n    lineHeight: 20px\n    letterSpacing: 0.1px\n  label-md:\n    fontFamily: \"Commissioner\"\n    fontSize: 12px\n    fontWeight: 600\n    lineHeight: 16px\n    letterSpacing: 0.2px\n  label-sm:\n    fontFamily: \"Commissioner\"\n    fontSize: 12px\n    fontWeight: 500\n    lineHeight: 16px\n    letterSpacing: 0.25px\n  mono-md:\n    fontFamily: \"Source Code Pro\"\n    fontSize: 13px\n    fontWeight: 500\n    lineHeight: 18px\n    letterSpacing: 0px\n```\n\n## Layout & Spacing\n\nThe application uses a **Fluid Responsive Grid** anchored by a persistent 256px left navigation sidebar on desktop (`>= 1024px`) and a collapsible drawer on tablet/mobile (`< 1024px`). A strict 4px/8px spacing rhythm ensures KPI cards, clinical charts, and data tables align cleanly. Comfortable density is used on overview dashboards; compact row padding is used inside high-volume data tables.\n\n```yaml\nspacing:\n  gutter-xs: 4px\n  gutter-sm: 8px\n  gutter-md: 16px\n  gutter-lg: 24px\n  gutter-xl: 32px\n  section: 32px\n  page-margin: 24px\n```\n\n## Elevation & Depth\n\nMedCore HMS relies on **Tonal Layers** paired with **Low-Contrast Outlines** (`1px solid` using `outline-variant`) rather than heavy drop shadows. White cards (`surface-container-lowest`) sit atop the cool-tinted `surface` canvas (`#F7F9FE`), while nested table headers and metric wells use `surface-container-low` (`#F2F3F9`). Modals and dropdowns use subtle ambient elevation to separate from the workspace.\n\n## Shapes\n\nCorners are crisp and approachable, signaling modern enterprise software without feeling overly playful. Cards use `12px` (`md`), interactive buttons and inputs use `8px` (`DEFAULT`), and status badges/pills use `full` (`9999px`) for instant visual distinction from rectangular data cells.\n\n```yaml\nrounded:\n  sm: 4px\n  DEFAULT: 8px\n  md: 12px\n  lg: 16px\n  xl: 20px\n  full: 9999px\n```\n\n## Motion & Micro-interaction\n\nMotion is crisp, understated, and functional. Interactive hover/focus transitions complete in `120ms` so clinical workflows feel immediate; drawers and modals enter in `220ms` with a smooth deceleration curve. Nothing loops or animates purely for decoration, and `prefers-reduced-motion` is respected.\n\n```yaml\nmotion:\n  state-change:\n    duration: 120ms\n    delay: 0ms\n    timingFunction: ease-out\n  surface-enter:\n    duration: 220ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.2, 0, 0, 1)\n  surface-exit:\n    duration: 150ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.3, 0, 1, 1)\n```\n\n## Voice & Content Strategy\n\n- **Tone of Voice:** Clear, clinical, and direct. Labels prioritize accuracy over flair (e.g., \"Admit Patient\", \"Dispense Prescription\", \"Pending TPA Approval\").\n- **Capitalisation:** Title Case for navigation items, page titles, and primary action buttons; Sentence case for helper text, empty states, and descriptions.\n- **Numbers & Dates:** Use `tabular-nums` for all metrics, currency (`$124,850`), bed occupancy (`84.2%`), and dates (`Dec 01, 2026`). Patient identifiers follow `MRN-2026-XXXX`.\n- **Action Labels:** Always use verb-object labels (`Book Appointment`, `Export Report`, `Register Patient`).\n\n## Components\n\nComponent implementations live as individual HTML sticker sheet files in\n`components/`. Each file contains the canonical, styled HTML components with\n`<!-- COMPONENT: name -->` comment markers. Read each file before use.\n\n- **Badge** \u2192 `@components/badge.html` \u2014 `badge-numeric`, `badge-dot`\n- **Button** \u2192 `@components/button.html` \u2014 `button-primary`, `button-icon`, `button-with-icon`\n- **Card** \u2192 `@components/card.html` \u2014 `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`\n- **Table** \u2192 `@components/table.html` \u2014 `table-standard`, `table-interactive`, `table-selectable`\n- **Typography** \u2192 `@components/typography.html` \u2014 `typography-display`, `typography-body`, `typography-label`\n",
+  "isGeneratingComponents": false,
+  "version": 1
+}

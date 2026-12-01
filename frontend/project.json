@@ -1,0 +1,44 @@
+{
+  "projectId": "8843210367218103779",
+  "resourceName": "projects/8843210367218103779",
+  "title": "Multi-Specialty Hospital Management System",
+  "designSystem": {
+    "name": "MedCore HMS - Design System",
+    "designMd": "DESIGN.md",
+    "manifest": "design-system.json",
+    "tailwindConfig": "tailwind.config.js",
+    "components": [
+      "components/badge.html",
+      "components/button.html",
+      "components/card.html",
+      "components/table.html",
+      "components/typography.html"
+    ]
+  },
+  "thumbnail": "assets/project-thumbnail.jpg",
+  "screens": [
+    {
+      "title": "Login \u2014 MedCore HMS",
+      "file": "screens/login.html"
+    },
+    {
+      "title": "Register \u2014 MedCore HMS",
+      "file": "screens/register.html"
+    },
+    {
+      "nodeId": "node_13136294948864045483",
+      "title": "Admin Dashboard \u2014 MedCore HMS",
+      "file": "screens/admin-dashboard.html"
+    },
+    {
+      "nodeId": "node_13563620365571275929",
+      "title": "Patient Management \u2014 MedCore HMS",
+      "file": "screens/patient-management.html"
+    },
+    {
+      "nodeId": "node_4920047313043000507",
+      "title": "Appointment Scheduling \u2014 MedCore HMS",
+      "file": "screens/appointment-scheduling.html"
+    }
+  ]
+}

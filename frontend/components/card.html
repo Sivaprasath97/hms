@@ -1,0 +1,88 @@
+<!-- Card (Containment) -->
+
+<!-- Variant: Elevated (metric &amp; Content Card) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md"
+      >
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-light-on-surface-variant" data-design-text-token="title-md">Bed Occupancy Rate</h3>
+            <p class="font-body text-body-sm text-light-outline" data-design-text-token="body-sm">Across 420 licensed beds</p>
+          </div>
+          <div class="w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">bed</span>
+          </div>
+        </header>
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <span class="font-display text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">84.2%</span>
+          <span class="font-label text-label-sm text-success bg-success-container px-2.5 py-0.5 rounded-full tabular-nums" data-design-text-token="label-sm">+2.4% vs last wk</span>
+        </div>
+      </article>
+    </div>
+
+<!-- Variant: Action -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md"
+      >
+        <header class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pending TPA Claims</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">14 insurance pre-authorizations awaiting verification</p>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">Total pending value: $48,920.00</p>
+        </div>
+        <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end gap-gutter-sm">
+          <button type="button" class="px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Review Claims</span>
+          </button>
+        </footer>
+      </article>
+    </div>
+
+<!-- Variant: Interactive -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#module"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change"
+      >
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">OPD Queue</h3>
+          <span class="material-symbols-outlined text-light-primary text-[20px]">arrow_forward</span>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">View 38 active outpatient consultations across 6 clinics.</p>
+        </div>
+      </a>
+
+      <!-- COMPONENT: card-interactive-2 -->
+      <div
+        role="button"
+        tabindex="0"
+        data-component-id="card-interactive-2"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change cursor-pointer"
+      >
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Lab Reports Ready</h3>
+          <span class="material-symbols-outlined text-light-secondary text-[20px]">biotech</span>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">19 hematology and radiology reports awaiting sign-off.</p>
+        </div>
+      </div>
+    </div>

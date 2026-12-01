@@ -1,0 +1,122 @@
+<!-- Table (Navigation) -->
+
+<!-- Variant: Standard -->
+<div class="w-full overflow-x-auto">
+      <!-- COMPONENT: table-standard -->
+      <div
+        data-component-id="table-standard"
+        data-component-type="table"
+        data-component-variant="standard"
+        class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden"
+      >
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+            <tr>
+              <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">
+                <span data-design-text-token="label-md">Patient ID</span>
+              </th>
+              <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">
+                <span data-design-text-token="label-md">Patient Name</span>
+              </th>
+              <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">
+                <span data-design-text-token="label-md">Department</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant">
+            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <td class="px-gutter-md py-3">
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">MRN-2026-8419</span>
+              </td>
+              <td class="px-gutter-md py-3">
+                <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Clara Henderson</span>
+              </td>
+              <td class="px-gutter-md py-3">
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cardiology</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+<!-- Variant: Interactive -->
+<div class="w-full">
+      <!-- COMPONENT: table-interactive -->
+      <div
+        data-component-id="table-interactive"
+        data-component-type="table"
+        data-component-variant="interactive"
+        class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden"
+      >
+        <div class="p-gutter-md border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="relative w-full sm:w-72">
+            <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3 top-1/2 -translate-y-1/2">search</span>
+            <input type="search" placeholder="Search patient or MRN..." class="w-full pl-9 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:outline-none focus:ring-2 focus:ring-light-primary" />
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" aria-sort="none" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">
+                  <span data-design-text-token="label-md">Patient</span>
+                </th>
+                <th scope="col" aria-sort="ascending" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">Time</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-3">
+                  <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Marcus Vance</span>
+                </td>
+                <td class="px-gutter-md py-3">
+                  <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">09:30 AM</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="px-gutter-md py-3 border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between">
+          <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Showing 1-1 of 1</span>
+        </div>
+      </div>
+    </div>
+
+<!-- Variant: Selectable -->
+<div class="w-full">
+      <!-- COMPONENT: table-selectable -->
+      <div
+        data-component-id="table-selectable"
+        data-component-type="table"
+        data-component-variant="selectable"
+        class="w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden"
+      >
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="w-10 px-gutter-md py-3">
+                  <input type="checkbox" aria-label="Select all rows" class="rounded border-light-outline text-light-primary focus:ring-light-primary" />
+                </th>
+                <th scope="col" aria-sort="none" class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant">
+                  <span data-design-text-token="label-md">Invoice ID</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr aria-selected="true" class="bg-light-surface-container-low">
+                <td class="w-10 px-gutter-md py-3">
+                  <input type="checkbox" checked aria-label="Select row" class="rounded border-light-outline text-light-primary focus:ring-light-primary" />
+                </td>
+                <td class="px-gutter-md py-3">
+                  <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">INV-2026-4092</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
