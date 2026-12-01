@@ -6,7 +6,7 @@ const path = require('path');
 
 const src = path.join(__dirname, '..', '..', 'frontend');
 const out = path.join(__dirname, '..', 'public');
-const INCLUDE = ['index.html', 'screens', 'js', 'assets'];
+const INCLUDE = ['index.html', 'screens', 'js', 'assets', 'css/app.css']; // app.css is prebuilt (frontend: npm run build:css)
 
 if (!fs.existsSync(src)) {
   console.error(`Frontend folder not found at ${src}. On Vercel, enable "Include files outside the root directory".`);
@@ -14,6 +14,7 @@ if (!fs.existsSync(src)) {
 }
 fs.rmSync(out, { recursive: true, force: true });
 for (const item of INCLUDE) {
+  fs.mkdirSync(path.dirname(path.join(out, item)), { recursive: true });
   fs.cpSync(path.join(src, item), path.join(out, item), { recursive: true });
 }
 const count = (dir) => fs.readdirSync(dir, { withFileTypes: true })

@@ -22,6 +22,10 @@ const appointmentSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-appointmentSchema.index({ date: 1 });
+// Indexes matching the app's queries
+appointmentSchema.index({ date: 1 });                // day view, dashboard "today", upcoming
+appointmentSchema.index({ status: 1, date: 1 });     // status filter + upcoming (Scheduled/Checked-In)
+appointmentSchema.index({ doctor: 1, date: 1 });     // double-booking check, per-doctor slots
+appointmentSchema.index({ patient: 1, date: 1 });    // a patient's appointments, cascade delete
 
 module.exports = mongoose.model('Appointment', appointmentSchema);

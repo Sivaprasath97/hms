@@ -23,7 +23,7 @@ exports.list = asyncHandler(async (req, res) => {
   if (doctor) filter.doctor = doctor;
   if (patient) filter.patient = patient;
 
-  const items = await Appointment.find(filter).sort({ date: 1 }).populate(POPULATE);
+  const items = await Appointment.find(filter).sort({ date: 1 }).populate(POPULATE).lean();
   res.json({ items, total: items.length });
 });
 

@@ -100,15 +100,20 @@
     $('appt-tbody').innerHTML = rows.length ? rows.map(function (a) {
       var p = a.patient || { fullName: '(deleted patient)', mrn: '' };
       return '<tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">' +
-        '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-on-surface tabular-nums">' + esc(to12h(hhmm(a.date))) + '</span></td>' +
-        '<td class="px-gutter-md py-3 whitespace-nowrap"><div class="flex flex-col">' +
+        '<td class="hidden sm:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-on-surface tabular-nums">' + esc(to12h(hhmm(a.date))) + '</span></td>' +
+        '<td class="px-3 sm:px-gutter-md py-3"><div class="flex flex-col gap-0.5">' +
+          // phones: time on top
+          '<span class="sm:hidden font-mono text-mono-md text-light-on-surface tabular-nums">' + esc(to12h(hhmm(a.date))) + '</span>' +
           '<span class="font-label text-label-lg text-light-on-surface">' + esc(p.fullName) + '</span>' +
-          '<span class="font-mono text-mono-md text-light-primary tabular-nums">' + esc(p.mrn) + '</span></div></td>' +
-        '<td class="px-gutter-md py-3 whitespace-nowrap"><div class="flex flex-col">' +
+          '<span class="font-mono text-mono-md text-light-primary tabular-nums">' + esc(p.mrn) + '</span>' +
+          // phones/tablets: physician column shown under the patient
+          '<span class="md:hidden font-body text-body-sm text-light-on-surface-variant">' + esc(a.doctor) + ' • ' + esc(a.department) + '</span>' +
+          '<span class="sm:hidden mt-1">' + HMS.badge(a.status) + '</span></div></td>' +
+        '<td class="hidden md:table-cell px-gutter-md py-3 whitespace-nowrap"><div class="flex flex-col">' +
           '<span class="font-body text-body-md text-light-on-surface">' + esc(a.doctor) + '</span>' +
           '<span class="font-body text-body-sm text-light-on-surface-variant">' + esc(a.department) + ' • ' + esc(a.type) + '</span></div></td>' +
-        '<td class="px-gutter-md py-3 whitespace-nowrap">' + HMS.badge(a.status) + '</td>' +
-        '<td class="px-gutter-md py-3 whitespace-nowrap text-right"><div class="inline-flex gap-1">' + actionHtml(a) + '</div></td>' +
+        '<td class="hidden sm:table-cell px-gutter-md py-3 whitespace-nowrap">' + HMS.badge(a.status) + '</td>' +
+        '<td class="px-3 sm:px-gutter-md py-3 whitespace-nowrap text-right"><div class="inline-flex gap-1">' + actionHtml(a) + '</div></td>' +
         '</tr>';
     }).join('') : messageRow(items.length ? 'No appointments match the filters.' : 'No appointments for this date.');
 
@@ -159,7 +164,7 @@
 
   $('slots-panel').addEventListener('click', function (e) {
     var b = e.target.closest('[data-slot]');
-    if (b) openBookingModal(b.dataset.doctor, b.dataset.slot);
+    if (b) window.openBookingModal(b.dataset.doctor, b.dataset.slot);
   });
 
   // ---------- Booking modal ----------
@@ -215,7 +220,7 @@
         },
       });
       HMS.toast('Appointment booked for ' + to12h(time));
-      closeBookingModal();
+      window.closeBookingModal();
       $('schedule-date').value = date;
       load();
     } catch (err) {

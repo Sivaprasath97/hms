@@ -23,6 +23,11 @@ const patientSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
+// Indexes matching the app's queries (lists are newest-first, optionally filtered)
+patientSchema.index({ createdAt: -1 });                  // directory + "new this month"
+patientSchema.index({ department: 1, createdAt: -1 });   // department filter
+patientSchema.index({ status: 1, createdAt: -1 });       // status filter + status counts
+
 // Auto-generate MRN like MRN-2026-0001
 patientSchema.pre('save', async function assignMrn(next) {
   if (this.mrn) return next();

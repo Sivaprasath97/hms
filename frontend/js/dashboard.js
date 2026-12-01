@@ -85,12 +85,15 @@
         var when = d.toDateString() === new Date().toDateString()
           ? HMS.formatTime(d) : d.toLocaleDateString([], { month: 'short', day: 'numeric' });
         return '<tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">' +
-          '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-primary tabular-nums">' + esc(p.mrn) + '</span></td>' +
-          '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-label text-label-lg text-light-on-surface">' + esc(p.fullName) + '</span></td>' +
-          '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant">' + esc(p.department) + '</span></td>' +
-          '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant">' + esc(p.physician || '—') + '</span></td>' +
-          '<td class="px-gutter-md py-3 whitespace-nowrap">' + HMS.badge(p.status) + '</td>' +
-          '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant tabular-nums">' + esc(when) + '</span></td>' +
+          '<td class="hidden sm:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-primary tabular-nums">' + esc(p.mrn) + '</span></td>' +
+          '<td class="px-3 sm:px-gutter-md py-3"><div class="flex flex-col gap-0.5">' +
+            '<span class="font-label text-label-lg text-light-on-surface">' + esc(p.fullName) + '</span>' +
+            '<span class="sm:hidden font-body text-body-sm text-light-on-surface-variant"><span class="font-mono text-light-primary">' + esc(p.mrn) + '</span> • ' + esc(p.department) + ' • ' + esc(when) + '</span>' +
+            '<span class="hidden sm:inline md:hidden font-body text-body-sm text-light-on-surface-variant">' + esc(p.department) + '</span></div></td>' +
+          '<td class="hidden md:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant">' + esc(p.department) + '</span></td>' +
+          '<td class="hidden lg:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant">' + esc(p.physician || '—') + '</span></td>' +
+          '<td class="px-3 sm:px-gutter-md py-3 whitespace-nowrap">' + HMS.badge(p.status) + '</td>' +
+          '<td class="hidden sm:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant tabular-nums">' + esc(when) + '</span></td>' +
           '</tr>';
       }).join('') : messageRow('No patients found.');
       $('table-count').textContent = 'Page ' + data.page + ' of ' + Math.max(data.pages, 1) + ' • ' + data.total + ' patients';
@@ -136,7 +139,7 @@
         },
       });
       HMS.toast('Patient registered: ' + p.mrn);
-      closeRegisterModal();
+      window.closeRegisterModal();
       loadStats();
       recent.page = 1;
       loadRecent();

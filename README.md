@@ -25,8 +25,23 @@ npm install
 cp .env.example .env        # then set MONGO_URI and JWT_SECRET
 npm run seed                # sample logins (+ demo data if the database is empty)
 npm run seed:random         # optional: 40 random patients + appointments
+npm run db:indexes          # create MongoDB indexes (needed once on production databases)
 npm run dev                 # http://localhost:5000
 ```
+
+### Styling (Tailwind CSS)
+
+Pages use a prebuilt stylesheet, `frontend/css/app.css` (committed). After adding or changing
+Tailwind classes in `frontend/screens/*.html` or `frontend/js/*.js`, rebuild it:
+
+```bash
+cd frontend
+npm install          # first time only
+npm run build:css    # or: npm run watch:css while editing
+```
+
+Icons come from a Material Symbols subset; when using a new icon, add its name (alphabetically)
+to the `icon_names=` list in each page's `<head>`.
 
 Open **http://localhost:5000** — the backend serves the frontend too.
 

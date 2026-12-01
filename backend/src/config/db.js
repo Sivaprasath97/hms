@@ -32,7 +32,8 @@ async function connectDB() {
 
   connecting = (async () => {
     await ensureSrvDns(uri);
-    const conn = await mongoose.connect(uri, { serverSelectionTimeoutMS: 15000 });
+    // Indexes: built automatically in development; in production (Vercel) run `npm run db:indexes` instead
+    const conn = await mongoose.connect(uri, { serverSelectionTimeoutMS: 15000, autoIndex: process.env.NODE_ENV !== 'production' });
     console.log(`MongoDB connected: ${conn.connection.host} / ${conn.connection.name}`);
     return conn.connection;
   })();

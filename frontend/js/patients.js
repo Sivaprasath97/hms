@@ -28,20 +28,25 @@
   // ---------- Table ----------
   function rowHtml(p) {
     var id = esc(p._id);
+    var sex = esc((p.gender || '?')[0]);
     return '<tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">' +
-      '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-primary tabular-nums">' + esc(p.mrn) + '</span></td>' +
-      '<td class="px-gutter-md py-3 whitespace-nowrap"><div class="flex flex-col">' +
+      '<td class="hidden md:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-primary tabular-nums">' + esc(p.mrn) + '</span></td>' +
+      '<td class="px-3 sm:px-gutter-md py-3"><div class="flex flex-col gap-0.5">' +
         '<span class="font-label text-label-lg text-light-on-surface">' + esc(p.fullName) + '</span>' +
-        '<span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">' + esc(p.phone) + '</span></div></td>' +
-      '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface tabular-nums">' +
-        esc(p.age) + ' yrs • ' + esc((p.gender || '?')[0]) + '</span></td>' +
-      '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-on-surface">' + esc(p.bloodGroup || '—') + '</span></td>' +
-      '<td class="px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant">' +
+        '<span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">' + esc(p.phone) + '</span>' +
+        // phones/tablets: hidden columns shown under the name
+        '<span class="md:hidden font-body text-body-sm text-light-on-surface-variant"><span class="font-mono text-light-primary">' + esc(p.mrn) + '</span> • ' +
+          esc(p.age) + ' yrs • ' + sex + ' • ' + esc(p.department) + '</span>' +
+        '<span class="sm:hidden mt-1">' + HMS.badge(p.status) + '</span></div></td>' +
+      '<td class="hidden md:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface tabular-nums">' +
+        esc(p.age) + ' yrs • ' + sex + '</span></td>' +
+      '<td class="hidden lg:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-mono text-mono-md text-light-on-surface">' + esc(p.bloodGroup || '—') + '</span></td>' +
+      '<td class="hidden md:table-cell px-gutter-md py-3 whitespace-nowrap"><span class="font-body text-body-md text-light-on-surface-variant">' +
         esc(p.department) + (p.physician ? ' • ' + esc(p.physician) : '') + '</span></td>' +
-      '<td class="px-gutter-md py-3 whitespace-nowrap">' + HMS.badge(p.status) + '</td>' +
-      '<td class="px-gutter-md py-3 whitespace-nowrap text-right"><div class="inline-flex gap-1">' +
-        '<button type="button" data-edit="' + id + '" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-primary hover:bg-light-surface-container-low">' +
-          '<span class="material-symbols-outlined text-[16px]">edit</span>Edit</button>' +
+      '<td class="hidden sm:table-cell px-gutter-md py-3 whitespace-nowrap">' + HMS.badge(p.status) + '</td>' +
+      '<td class="px-3 sm:px-gutter-md py-3 whitespace-nowrap text-right"><div class="inline-flex gap-1">' +
+        '<button type="button" data-edit="' + id + '" aria-label="Edit patient" class="inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-primary hover:bg-light-surface-container-low">' +
+          '<span class="material-symbols-outlined text-[16px]">edit</span><span class="hidden sm:inline">Edit</span></button>' +
         (isAdmin ? '<button type="button" data-delete="' + id + '" aria-label="Delete patient" class="inline-flex items-center px-2 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-error hover:bg-light-error-container">' +
           '<span class="material-symbols-outlined text-[16px]">delete</span></button>' : '') +
       '</div></td></tr>';
@@ -87,7 +92,7 @@
     var del = e.target.closest('[data-delete]');
     if (edit) {
       var p = state.items.find(function (x) { return x._id === edit.dataset.edit; });
-      if (p) openRegisterModal(p);
+      if (p) window.openRegisterModal(p);
     } else if (del) {
       var target = state.items.find(function (x) { return x._id === del.dataset.delete; });
       if (!confirm('Delete ' + (target ? target.fullName : 'this patient') + ' and all their appointments? This cannot be undone.')) return;
@@ -135,7 +140,7 @@
         var created = await HMS.api('/patients', { method: 'POST', body: body });
         HMS.toast('Patient registered: ' + created.mrn);
       }
-      closeRegisterModal();
+      window.closeRegisterModal();
       loadPatients();
       loadMetrics();
     } catch (err) {
@@ -177,7 +182,7 @@
   // Open the add-patient modal directly when coming from the dashboard (?new=1), or prefill search (?search=)
   var qs = new URLSearchParams(location.search);
   if (qs.get('search')) $('patient-search').value = qs.get('search');
-  if (qs.get('new')) openRegisterModal();
+  if (qs.get('new')) window.openRegisterModal();
 
   loadMetrics();
   loadPatients();

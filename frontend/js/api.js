@@ -21,7 +21,7 @@
       return localStorage.getItem(TOKEN_KEY) || sessionStorage.getItem(TOKEN_KEY);
     },
     user: function () {
-      try { return JSON.parse(store().getItem(USER_KEY)); } catch (e) { return null; }
+      try { return JSON.parse(store().getItem(USER_KEY)); } catch { return null; }
     },
     clear: function () {
       [localStorage, sessionStorage].forEach(function (s) { s.removeItem(TOKEN_KEY); s.removeItem(USER_KEY); });
@@ -50,12 +50,12 @@
         headers: headers,
         body: options.body ? JSON.stringify(options.body) : undefined,
       });
-    } catch (e) {
+    } catch {
       throw new Error('Cannot reach the server. Is the backend running on port 5000?');
     }
 
     var data = null;
-    try { data = await res.json(); } catch (e) { /* empty body */ }
+    try { data = await res.json(); } catch { /* empty body */ }
 
     if (res.status === 401 && token) {
       // token expired or invalid -> back to login

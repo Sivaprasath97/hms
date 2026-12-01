@@ -21,7 +21,7 @@ exports.list = asyncHandler(async (req, res) => {
   }
 
   const [items, total] = await Promise.all([
-    Patient.find(filter).sort({ createdAt: -1 }).skip((page - 1) * limit).limit(limit),
+    Patient.find(filter).sort({ createdAt: -1 }).skip((page - 1) * limit).limit(limit).lean(),
     Patient.countDocuments(filter),
   ]);
   res.json({ items, total, page, pages: Math.ceil(total / limit) });
