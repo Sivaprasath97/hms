@@ -16,22 +16,36 @@ async function ensureSrvDns(uri) {
   }
 }
 
+// One shared connection. Serverless (Vercel) reuses it across requests on a warm instance.
+let connecting = null;
+
 async function connectDB() {
+  if (mongoose.connection.readyState === 1) return mongoose.connection;
+  if (connecting) return connecting;
+
   const uri = process.env.MONGO_URI;
   if (!uri) {
-    console.error('MONGO_URI is not set. Copy .env.example to .env and set it.');
-    process.exit(1);
+    const msg = 'MONGO_URI is not set. Copy .env.example to .env (or add it in Vercel > Settings > Environment Variables).';
+    console.error(msg);
+    throw new Error(msg);
   }
-  try {
+
+  connecting = (async () => {
     await ensureSrvDns(uri);
     const conn = await mongoose.connect(uri, { serverSelectionTimeoutMS: 15000 });
     console.log(`MongoDB connected: ${conn.connection.host} / ${conn.connection.name}`);
+    return conn.connection;
+  })();
+
+  try {
+    return await connecting;
   } catch (err) {
+    connecting = null; // allow a retry on the next request
     console.error(`MongoDB connection failed: ${err.message}`);
     if (/whitelist|IP.*access list|ReplicaSetNoPrimary|Server selection timed out/i.test(err.message)) {
-      console.error('Hint: in MongoDB Atlas > Network Access, add your current IP address (or 0.0.0.0/0 for testing).');
+      console.error('Hint: in MongoDB Atlas > Network Access, allow your IP (on Vercel: 0.0.0.0/0).');
     }
-    process.exit(1);
+    throw err;
   }
 }
 
